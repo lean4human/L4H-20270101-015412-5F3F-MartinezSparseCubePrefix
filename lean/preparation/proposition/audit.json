@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Root one gives the initial entry and root 100000001 gives the twenty-ninth entry at the included endpoint.",
+      "clause": "printed-list",
+      "conclusion": "The list equality gives both the presence of all 29 printed cubes and exclusion of any other cube below the bound.",
+      "definitions": "The range mapped by successor lists the roots in strictly increasing order and returns selected cubes.",
+      "dependencies": "Strict monotonicity of natural cubing identifies the filtered root order with the source cube order.",
+      "hypotheses": "The filter uses the precise membership conditions from line five throughout the bounded range.",
+      "nonvacuity": "The scan contains nonempty hits at both endpoints, with omitted roots such as ten in the interior.",
+      "quantifiers": "The exact list comparison covers each positive root from one through the inclusive largest listed root.",
+      "scope_and_credit": "The fixed three sequence fields give the values and the two extension notes identify the last contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Cube eight qualifies. Cube one thousand fails because it ends in zero. Internal zeroes can remain.",
+      "clause": "selection",
+      "conclusion": "The definition accepts a cube exactly under the digit-count and units-position conditions on line five.",
+      "definitions": "The digit set is obtained from the base-ten representation of the cube and removes repeated digits.",
+      "dependencies": "Mathlib natural digits, finite-set cardinality and natural remainder encode the stated decimal tests.",
+      "hypotheses": "Positive roots, a nonzero cube residue modulo ten and no more than three distinct digits are required.",
+      "nonvacuity": "The root one gives cube one and satisfies all three independent conditions directly.",
+      "quantifiers": "Selection is a predicate of a nonnegative Lean natural that is further required to be positive.",
+      "scope_and_credit": "The predicate uses the membership definition in Martínez’s fixed OEIS entry without adding a digit restriction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Root 1000001 is excluded by McMahon’s range and included by Wilson’s loop as the twenty-seventh hit.",
+      "clause": "program-bounds",
+      "conclusion": "Both program prefixes agree with the selected cubes through exactly the specified cutoffs.",
+      "definitions": "List take selects the first 26 and first 27 of the independently checked printed list.",
+      "dependencies": "A root is a multiple of ten exactly when its cube is, supporting the equivalence of the two residue tests.",
+      "hypotheses": "The Mathematica Range is inclusive at one million and Wilson’s strict loop condition includes the next root.",
+      "nonvacuity": "The adjacent bounds give different observed lists, with counts of 26 and 27 respectively.",
+      "quantifiers": "The two subsidiary list equalities range over every positive root through their respective program bounds.",
+      "scope_and_credit": "These are the distinct bounds of the programs credited respectively to James C. McMahon and Robert G. Wilson v.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c16fa66709f7e143afe6fa204dee7d88dacbc9442ec04e9b0c46b510caaf6c69",
+  "repository": "lean4human/L4H-20270101-015412-5F3F-MartinezSparseCubePrefix",
+  "reviewer_operation": "site-review-3oT981NRNc7DusNp8rGmhnsTY2jbYL2ZpI9twnTS6-I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers the positive-root filter, exact ordered equality with the complete printed list, and both shorter ordered equalities at the separate stated program bounds. All three counts were independently reproduced.",
+  "source_digest": "eb54e32f3f7743814f2d505052b4a8fa11e111ab08ffe1a264b37ab341ce8b98",
+  "target_id": "proposition"
+}
