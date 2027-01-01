@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "1,8,27,64,125,216,343,512,729,1331,2744,3375,46656,238328,778688,",
+      "id": "printed-list",
+      "lean_fragment": "def martinezPublished : List ℕ :=",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Cubes using at most three distinct digits, not ending in 0.",
+      "id": "selection",
+      "lean_fragment": "(x ^ 3) % 10 ≠ 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "fQ[n_] := Mod[n, 10] > 0 && Length@ Union@ IntegerDigits[n^3] < 4; k = 1; lst = {}; While[k < 1000002, If[ fQ@k, AppendTo[lst, k]]; k++]; lst^3 (* _Robert G. Wilson v_, Jul 10 2025 *)",
+      "id": "program-bounds",
+      "lean_fragment": "martinezPrefix 1000001 = martinezPublished.take 27",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-7fd00bf759a5eb8cfa8d9188d0b61b63b9a1d780",
+  "reading": {
+    "en": {
+      "contribution": "Verify the completeness of the 29 listed cubes through the final published root and preserve the two distinct program bounds.",
+      "credit": "Gonzalo Martínez published the sequence. James C. McMahon and Robert G. Wilson v provided the two finite programs. Wilson and David A. Corneth supplied the last two extensions. We replayed the exact ranges.",
+      "motivation": "Verify the completeness of the 29 listed cubes through the final published root and preserve the two distinct program bounds.",
+      "statement": "Select a cube $c=x^3$ of a positive integer $x$ if its usual decimal expansion contains at most three distinct digits and its last digit is nonzero. Zeros elsewhere are allowed.\n\nFor $1\\le x\\le 100000001$, the complete list of selected cubes in strictly increasing order is\n\n$1$, $8$, $27$, $64$, $125$  \n$216$, $343$, $512$, $729$, $1331$  \n$2744$, $3375$, $46656$, $238328$, $778688$  \n$1030301$, $5177717$, $7077888$, $9393931$, $700227072$  \n$1003003001$, $44474744007$, $1000300030001$, $1000030000300001$, $1331399339931331$  \n$3163316636166336$, $1000003000003000001$, $1000000300000030000001$, $1000000030000000300000001$\n\nThere are $29$ entries. The first $26$ are exactly those obtained for $x\\le 1000000$, and the first $27$ are exactly those obtained for $x\\le 1000001$.",
+      "title": "Exact prefix for sparse decimal cubes"
+    },
+    "zh": {
+      "contribution": "核验末个印刷项以前 29 个立方数的完整性，并保留两个程序各自的范围。",
+      "credit": "原始数列与猜想归于 Gonzalo Martínez。原表及后续计算保留各自署名。",
+      "motivation": "核验末个印刷项以前 29 个立方数的完整性，并保留两个程序各自的范围。",
+      "statement": "设 $x$ 为正整数。若立方数 $c=x^3$ 的通常十进制表示至多用到三种不同的数字，且末位非零，就选取 $c$。其他位置允许出现零。\n\n当 $1\\le x\\le 100000001$ 时，全部入选的立方数按严格递增顺序排列如下。\n\n$1$, $8$, $27$, $64$, $125$  \n$216$, $343$, $512$, $729$, $1331$  \n$2744$, $3375$, $46656$, $238328$, $778688$  \n$1030301$, $5177717$, $7077888$, $9393931$, $700227072$  \n$1003003001$, $44474744007$, $1000300030001$, $1000030000300001$, $1331399339931331$  \n$3163316636166336$, $1000003000003000001$, $1000000300000030000001$, $1000000030000000300000001$\n\n共 $29$ 项。前 $26$ 项恰好是 $x\\le 1000000$ 时的全部入选项，前 $27$ 项恰好是 $x\\le 1000001$ 时的全部入选项。",
+      "title": "少数位立方数的精确前缀"
+    }
+  },
+  "repository": "lean4human/L4H-20270101-015412-5F3F-MartinezSparseCubePrefix",
+  "review_scope": {
+    "boundary_cases": "The root must be positive. The construction includes exponent zero. The two finite ranges include their respective upper endpoints.",
+    "correspondence": {
+      "conclusion": "Verify the completeness of the 29 listed cubes through the final published root and preserve the two distinct program bounds.",
+      "correspondence": "Verify the completeness of the 29 listed cubes through the final published root and preserve the two distinct program bounds.",
+      "definitions": "The digit list is converted to a finite set. Remainder modulo ten tests the last digit.",
+      "hypotheses": "Take positive roots and keep at most three distinct decimal digits. The maximum question additionally excludes zero throughout.",
+      "reviewer": "site-review-3oT981NRNc7DusNp8rGmhnsTY2jbYL2ZpI9twnTS6-I",
+      "scope": "Only the exact ranges and conditions visibly stated in the closed Lean proposition are included.",
+      "source_statement": "Verify the completeness of the 29 listed cubes through the final published root and preserve the two distinct program bounds."
+    },
+    "dependencies": "Ordinary decimal digits, central selection by a digit count and monotonicity of cubing give the comparison.",
+    "domains": "The roots, exponents, values and bounds are natural numbers.",
+    "nonvacuity": "The displayed cube qualifies, as do the one-digit cubes and the explicit family.",
+    "preparer": "site-publication-7fd00bf759a5eb8cfa8d9188d0b61b63b9a1d780",
+    "reviewer": "site-review-3oT981NRNc7DusNp8rGmhnsTY2jbYL2ZpI9twnTS6-I",
+    "source_sha256": "eb54e32f3f7743814f2d505052b4a8fa11e111ab08ffe1a264b37ab341ce8b98",
+    "target_digest": "3356aaf1fb3d3ffc0adba19a1002d5aed7ec37fcdf6d2a82268af7b85d5588fe"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Gonzalo Martínez"
+    ],
+    "locator": "Gonzalo Martínez, OEIS A385175, revision twenty two, lines two through five, the complete printed list, with program limits on lines ten and eleven and extensions on lines sixteen and seventeen.",
+    "path": "README.md",
+    "prior_credit": "Gonzalo Martínez published the sequence. James C. McMahon and Robert G. Wilson v provided the two finite programs. Wilson and David A. Corneth supplied the last two extensions. We replayed the exact ranges.",
+    "revision": "7fd00bf759a5eb8cfa8d9188d0b61b63b9a1d780",
+    "sha256": "eb54e32f3f7743814f2d505052b4a8fa11e111ab08ffe1a264b37ab341ce8b98"
+  },
+  "source_digest": "eb54e32f3f7743814f2d505052b4a8fa11e111ab08ffe1a264b37ab341ce8b98",
+  "sources": {
+    "README.md": {
+      "sha256": "eb54e32f3f7743814f2d505052b4a8fa11e111ab08ffe1a264b37ab341ce8b98"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef cubeDigits (x : ℕ) : Finset ℕ :=\n  (Nat.digits 10 (x ^ 3)).toFinset\n\ndef martinezCube (x : ℕ) : Prop :=\n  0 < x ∧ (x ^ 3) % 10 ≠ 0 ∧ (cubeDigits x).card ≤ 3\n\ndef martinezPrefix (limit : ℕ) : List ℕ :=\n  ((List.range limit).map Nat.succ).filterMap\n    (fun x => if 0 < x ∧ (x ^ 3) % 10 ≠ 0 ∧ (cubeDigits x).card ≤ 3 then some (x ^ 3) else none)\n\ndef martinezPublished : List ℕ :=\n  [1, 8, 27, 64, 125, 216, 343, 512, 729, 1331, 2744, 3375, 46656, 238328,\n   778688, 1030301, 5177717, 7077888, 9393931, 700227072, 1003003001,\n   44474744007, 1000300030001, 1000030000300001, 1331399339931331,\n   3163316636166336, 1000003000003000001, 1000000300000030000001,\n   1000000030000000300000001]\n\ndef wishpool_target_prop : Prop :=\n  martinezPrefix 100000001 = martinezPublished ∧\n    martinezPrefix 1000000 = martinezPublished.take 26 ∧\n    martinezPrefix 1000001 = martinezPublished.take 27\n",
+    "state": "preparing",
+    "target_digest": "3356aaf1fb3d3ffc0adba19a1002d5aed7ec37fcdf6d2a82268af7b85d5588fe"
+  },
+  "target_id": "proposition"
+}
