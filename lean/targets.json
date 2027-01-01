@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-015412-5F3F-MartinezSparseCubePrefix",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3356aaf1fb3d3ffc0adba19a1002d5aed7ec37fcdf6d2a82268af7b85d5588fe",
+      "source": {
+        "revision": "7fd00bf759a5eb8cfa8d9188d0b61b63b9a1d780",
+        "path": "README.md",
+        "sha256": "eb54e32f3f7743814f2d505052b4a8fa11e111ab08ffe1a264b37ab341ce8b98",
+        "authors": [
+          "Gonzalo Martínez"
+        ],
+        "locator": "Gonzalo Martínez, OEIS A385175, revision twenty two, lines two through five, the complete printed list, with program limits on lines ten and eleven and extensions on lines sixteen and seventeen.",
+        "prior_credit": "Gonzalo Martínez published the sequence. James C. McMahon and Robert G. Wilson v provided the two finite programs. Wilson and David A. Corneth supplied the last two extensions. We replayed the exact ranges."
+      },
+      "reading": {
+        "en": {
+          "statement": "Select a cube $c=x^3$ of a positive integer $x$ if its usual decimal expansion contains at most three distinct digits and its last digit is nonzero. Zeros elsewhere are allowed.\n\nFor $1\\le x\\le 100000001$, the complete list of selected cubes in strictly increasing order is\n\n$1$, $8$, $27$, $64$, $125$  \n$216$, $343$, $512$, $729$, $1331$  \n$2744$, $3375$, $46656$, $238328$, $778688$  \n$1030301$, $5177717$, $7077888$, $9393931$, $700227072$  \n$1003003001$, $44474744007$, $1000300030001$, $1000030000300001$, $1331399339931331$  \n$3163316636166336$, $1000003000003000001$, $1000000300000030000001$, $1000000030000000300000001$\n\nThere are $29$ entries. The first $26$ are exactly those obtained for $x\\le 1000000$, and the first $27$ are exactly those obtained for $x\\le 1000001$.",
+          "title": "Exact prefix for sparse decimal cubes",
+          "value": "Verify the completeness of the 29 listed cubes through the final published root and preserve the two distinct program bounds."
+        },
+        "zh": {
+          "statement": "设 $x$ 为正整数。若立方数 $c=x^3$ 的通常十进制表示至多用到三种不同的数字，且末位非零，就选取 $c$。其他位置允许出现零。\n\n当 $1\\le x\\le 100000001$ 时，全部入选的立方数按严格递增顺序排列如下。\n\n$1$, $8$, $27$, $64$, $125$  \n$216$, $343$, $512$, $729$, $1331$  \n$2744$, $3375$, $46656$, $238328$, $778688$  \n$1030301$, $5177717$, $7077888$, $9393931$, $700227072$  \n$1003003001$, $44474744007$, $1000300030001$, $1000030000300001$, $1331399339931331$  \n$3163316636166336$, $1000003000003000001$, $1000000300000030000001$, $1000000030000000300000001$\n\n共 $29$ 项。前 $26$ 项恰好是 $x\\le 1000000$ 时的全部入选项，前 $27$ 项恰好是 $x\\le 1000001$ 时的全部入选项。",
+          "title": "少数位立方数的精确前缀",
+          "value": "核验末个印刷项以前 29 个立方数的完整性，并保留两个程序各自的范围。"
+        }
+      }
+    }
+  }
 }
